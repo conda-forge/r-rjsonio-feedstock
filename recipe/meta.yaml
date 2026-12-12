@@ -3,7 +3,7 @@
 
 package:
   name: r-rjsonio
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca924047c88c0b48334a562e8ec319dab7b114435fdf36764eab41db9eeb259f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
